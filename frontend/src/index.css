@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  .dark {
+    /* --- NEW BLACK & GOLD THEME --- */
+    --background: 240 10% 3.9%; /* Near Black */
+    --foreground: 48 96% 90%; /* Soft Yellow */
+
+    --card: 240 10% 5.9%; /* Slightly Lighter Black */
+    --card-foreground: 48 96% 90%;
+
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 48 96% 90%;
+
+    --primary: 48 96% 57%; /* Gold */
+    --primary-foreground: 240 10% 3.9%; /* Black text on gold buttons */
+
+    --secondary: 240 4% 16%;
+    --secondary-foreground: 48 96% 90%;
+
+    --muted: 240 4% 16%;
+    --muted-foreground: 240 4% 46%;
+
+    --accent: 240 4% 16%;
+    --accent-foreground: 48 96% 90%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 48 96% 37%; /* Muted Gold for borders */
+    --input: 240 4% 16%;
+    --ring: 48 96% 57%; /* Gold for focus rings */
+    
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
